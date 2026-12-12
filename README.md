@@ -317,7 +317,7 @@ curl -X POST http://localhost:8000/api/v1/eval \
 
 **Yasir Alazmi**
 - Email: [yasir.alazmi@outlook.sa](mailto:yasir.alazmi@outlook.sa)
-- LinkedIn: [yasir-alazmi-471832436](https://www.linkedin.com/in/yasir-alazmi-471832436)
+- LinkedIn: [yasir-alazmi](https://www.linkedin.com/in/yasir-alazmi)
 - GitHub: [Yasir-Alazmi](https://github.com/Yasir-Alazmi)
 
 _Design, evaluation and review by the author; parts of the implementation were written with AI coding assistants and then reviewed and tested._
